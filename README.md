@@ -2,7 +2,7 @@
 
 Code and derived data for the article:
 
-> Owais, Iqbal, M.S., Muhammad, W. *Floods Without Relief: Why Pakistan Remains in Drought Despite Recurrent Floods.* Submitted to *Climate Risk Management* (Elsevier), 2026.
+> Ali, O., Iqbal, M.S., Muhammad, W. *Floods Without Relief: Why Pakistan Remains in Drought Despite Recurrent Floods.* Submitted to *Climate Risk Management* (Elsevier), 2026.
 
 The study asks why floods fail to end drought across all **160 districts of Pakistan** in **1981–2025**, and whether national and provincial flood and drought policies address the reasons. It combines four rainfall datasets, ERA5-Land, GloFAS river discharge, GRACE/GRACE-FO water storage (to September 2026) and Sentinel-1 flood maps, and reviews ten policy instruments against the evidence.
 

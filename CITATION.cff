@@ -7,7 +7,8 @@ repository-code: "https://github.com/owaisali07/floods-without-relief-pakistan"
 version: "1.0.0"
 date-released: "2026-11-30"
 authors:
-  - name: "Owais"
+  - family-names: "Ali"
+    given-names: "Owais"
     affiliation: "Department of Space Science, Institute of Space Technology, Islamabad, Pakistan"
   - family-names: "Iqbal"
     given-names: "Muhammad Shahid"
@@ -25,7 +26,8 @@ preferred-citation:
   type: article
   title: "Floods Without Relief: Why Pakistan Remains in Drought Despite Recurrent Floods"
   authors:
-    - name: "Owais"
+    - family-names: "Ali"
+      given-names: "Owais"
     - family-names: "Iqbal"
       given-names: "Muhammad Shahid"
     - family-names: "Muhammad"
