@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to config/paths.json and edit. Relative paths are resolved against the repository root. See data/README_data.md for the content and source of every input.",
+  "seasonal_clock_data": "data/external/seasonal_clock",
+  "district_rainfall_series": "data/external/district_series",
+  "drought_bulletins_project": "data/external/drought_bulletins",
+  "open_hydrology_data": "data/external/open_hydrology",
+  "boundaries_yield_ndvi_project": "data/external/boundaries_yield_ndvi",
+  "esa_cci_sm_global_zips": "data/external/esa_cci_sm",
+  "earth_engine_project": "YOUR-EARTH-ENGINE-PROJECT-ID",
+  "drawio_exe": "draw.io"
+}

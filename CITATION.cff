@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "Floods Without Relief: code and derived data"
+type: software
+license: MIT
+repository-code: "https://github.com/owaisali07/floods-without-relief-pakistan"
+version: "1.0.0"
+date-released: "2026-11-30"
+authors:
+  - name: "Owais"
+    affiliation: "Department of Space Science, Institute of Space Technology, Islamabad, Pakistan"
+  - family-names: "Iqbal"
+    given-names: "Muhammad Shahid"
+    affiliation: "Department of Space Science, Institute of Space Technology, Islamabad, Pakistan"
+  - family-names: "Muhammad"
+    given-names: "Wisal"
+keywords:
+  - compound flood-drought
+  - drought recovery
+  - terrestrial water storage
+  - GRACE
+  - Pakistan
+  - climate risk management
+preferred-citation:
+  type: article
+  title: "Floods Without Relief: Why Pakistan Remains in Drought Despite Recurrent Floods"
+  authors:
+    - name: "Owais"
+    - family-names: "Iqbal"
+      given-names: "Muhammad Shahid"
+    - family-names: "Muhammad"
+      given-names: "Wisal"
+  journal: "Climate Risk Management"
+  year: 2026
+  status: submitted

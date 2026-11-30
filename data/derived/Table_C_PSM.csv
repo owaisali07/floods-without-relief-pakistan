@@ -1,0 +1,4 @@
+year,n_treated,n_pairs,ATT_drought_months_12m,ATT_SSI3_rabi,ATT_drought_months_12m_lo,ATT_SSI3_rabi_lo,ATT_drought_months_12m_hi,ATT_SSI3_rabi_hi,max_abs_SMD
+2010,7,7,-0.857,0.614,-2.143,0.252,0.0,0.963,0.585
+2022,98,94,0.372,-0.362,-0.096,-0.6,0.862,-0.096,0.371
+2025,114,47,0.064,-0.158,-0.341,-0.445,0.532,0.129,0.423

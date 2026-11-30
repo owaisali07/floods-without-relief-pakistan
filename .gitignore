@@ -1,0 +1,11 @@
+# local configuration and inputs (not redistributed)
+config/paths.json
+data/raw/
+data/external/
+data/processed/
+*.parquet
+*.npz
+# python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.log
